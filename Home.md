@@ -1,1 +1,5 @@
-Welcome to the USPAnalytics wiki!
+Bem-vindo à wiki do USP Analytics. O desenvolvimento desse projeto faz parte da disciplina MAC0218 - Técnicas de Programação II, do IME-USP.
+
+Nossa proposta é criar um _website_ que funcione como plataforma de acesso aos dados de transparência da USP, indexada, pesquisável e inteiramente disponível pelo navegador. Pretendemos, além disso, disponibilizar análises gráficas básicas como gráficos pizza do orçamento por instituto e por categoria, gráficos de correlação entre orçamento e número de alunos, entre outros. Em um primeiro momento, o foco será em dados financeiros já disponibilizados pela Universidade.
+
+Tomaremos como referências os sites [Para onde foi o meu dinheiro?](http://paraondefoiomeudinheiro.org.br/datasets/overview), o [Portal da Transparência do Governo Federal](http://www.portaltransparencia.gov.br/), o [do Município de São Paulo](http://transparencia.prefeitura.sp.gov.br/), e o [Dados USP](https://uspdigital.usp.br/anuario).
