@@ -22,7 +22,7 @@ telecomunicações.
 * **Dotação:** verba total recebida por um órgão. Normalmente, é a soma do orçamento destinado a pessoal e da dotação básica.
 
 # Glossário de siglas
-## Unidades de Ensino e Pesquisa:
+## Unidades de Ensino e Pesquisa
 
 * **EACH**: Escola de Artes, Ciências e Humanidades.
 * **ECA**: Escola de Comunicação e Artes.
@@ -97,7 +97,7 @@ telecomunicações.
 * **SVOC**: Serviço de Verificação de Óbitos da Capital.
 * **SVOI**: Serviço de Verificação de Óbitos do Interior.
 
-## Órgãos de apoio:
+## Órgãos de apoio
 
 * **SCS**: Superintendência de Comunicação Social.
 * **CDI**: Centro de Difusão Internacional.
@@ -111,7 +111,7 @@ telecomunicações.
 * **DRH**: Departamento de Recursos Humanos.
 * **SAUSP**: Sistema de Arquivos da USP.
 
-## Órgãos de serviço:
+## Órgãos de serviço
 
 * **CEPEUSP**: Centro de Práticas Esportivas da USP
 * **EDUSP**: Editora USP
